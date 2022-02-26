@@ -1,0 +1,16 @@
+# Welcome to Notes-App Wiki #
+***
+## About ##
+> This notes application written completely in kotlin is a small applicatin that in the completion of this app to add, read, update and delete notes that the user has entered into the program. A list of all the notes written will able to be saved to the system even after the appplication ends using a form of xml or xStream currently used in jave to save objects without being automatically deleted after shut down. The purpose of this Notes- App is to successfully use appropiate dependencies, Scanner utils and Loggers in order to successfully complete this project for the next following weeks. 
+
+## Features ##
+> * Using CRUD to create, read, update and delete notes that are stored in the program
+> * A skeleton menu has been added and a more advance menu will be added at a later date
+> * A utility package containg a Scanner class is user to read user input rather than import java Scanner
+> * Throw and catches are used to catch an error and return a message without allowing the program to completely crash
+> * A Kotlin-Logger is added to the program to allow for logger information to be log onto the screen.
+
+## Application ##
+![menu](https://user-images.githubusercontent.com/78036222/155629650-6f2db541-2d63-47c0-979f-aa4a52cad881.jpg)
+![menu](https://user-images.githubusercontent.com/78036222/155629650-6f2db541-2d63-47c0-979f-aa4a52cad881.jpg)
+![menu](https://user-images.githubusercontent.com/78036222/155629650-6f2db541-2d63-47c0-979f-aa4a52cad881.jpg)
