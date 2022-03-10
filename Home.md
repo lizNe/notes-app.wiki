@@ -9,7 +9,16 @@ The purpose of this app to add, read, update and delete notes that the user has 
 
 
 ## Application ##
-![menu](https://user-images.githubusercontent.com/78036222/155629650-6f2db541-2d63-47c0-979f-aa4a52cad881.jpg)
+> ### Start Up [Menu](https://user-images.githubusercontent.com/78036222/155629650-6f2db541-2d63-47c0-979f-aa4a52cad881.jpg)
+
+
+> ### ![List](https://user-images.githubusercontent.com/78036222/157554106-01753024-ccb5-4515-98a6-ce23597f6867.jpg)
+
+![program1](https://user-images.githubusercontent.com/78036222/157554066-a03b6f96-20a3-4a5e-a0d9-839f2858bb17.jpg)
+> ### Delete a note
+
+> ### Update a note
+
 
 
 ## Features ##
