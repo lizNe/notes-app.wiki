@@ -2,10 +2,10 @@
 <img align="right" src="https://user-images.githubusercontent.com/78036222/157557771-468f5ca7-5d37-4070-a8f0-7acdce2769fe.png">
 
 ## What is this app About ? ##
-Notes app is a small interactive program that stores users notes in the program. The user can choose from a option menu to add, delete, update and list their notes. The notes will be displayed to the user on the screen. Over time The overall appearance, structure and functionality of this application will progress.
+Notes app is a small interactive program that allows users to create and store users notes. The user can choose from an option menu to add, delete, update and list their notes. The notes will be displayed to the user on the screen. Over time The overall appearance, structure and functionality of this application will progress and imrpove.
 
 ## Purpose of Notes App ##
-The purpose of this app to add, read, update and delete notes that the user has entered into the program. A list of all the notes written will able to be saved to the system even after the appplication ends using a form of xml or xStream currently used in jave to save objects without being automatically deleted after shut down. The purpose of this Notes- App is to successfully use appropiate dependencies, Scanner utils and Loggers in order to successfully complete this project for the next following weeks. 
+The purpose of this app to add, read, update and delete notes that the user has entered into the program. A list of all the notes written will able to be saved to the system even after the appplication ends using a form of xml or xStream currently used in java to save objects without being automatically deleted after shut down. The purpose of this Notes- App is to successfully use appropiate dependencies, Scanner utils and Loggers in order to successfully complete this project for the next following weeks. All of this program is written in the programming language Kotlin and testing will be carried out on the entire program using assertations and annonations to ensure there is no bugs or errors in our coding of the app throughout.
 
 ## Features ##
 > * Using CRUD to create, read, update and delete notes that are stored in the program
